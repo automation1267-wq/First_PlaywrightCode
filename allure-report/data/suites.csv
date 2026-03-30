@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10350","Verify Custom test","","2026-03-23","passed","2026-03-23","","DataDriven.spec.js","",""
+"","7321","@Web Verify Validation","","2026-03-23","passed","2026-03-23","","MoreValidationTest.spec.js","",""
+"","11703","Browser PlayWright test","","2026-03-23","passed","2026-03-23","","UIBasicTests.spec.js","",""
